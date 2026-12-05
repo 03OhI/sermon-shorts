@@ -1,0 +1,14 @@
+{
+  "name": "sermon-shorts",
+  "description": "설교 영상을 올리면 한글 자막 쇼츠를 만들어 주는 Claude 스킬",
+  "owner": {
+    "name": "sermon-shorts contributors"
+  },
+  "plugins": [
+    {
+      "name": "sermon-shorts",
+      "source": "./plugins/sermon-shorts",
+      "description": "설교 영상에서 핵심 대목을 골라 한글 자막이 들어간 세로 쇼츠(9:16, 1분 이내)를 만든다"
+    }
+  ]
+}
